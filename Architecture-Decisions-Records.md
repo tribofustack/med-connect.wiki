@@ -74,7 +74,14 @@ Após avaliação das opções, decidimos pelo Nginx devido à sua robustez, sup
 Estamos desenvolvendo um sistema com múltiplos microserviços que precisam ser gerenciados, escalados e monitorados de maneira eficiente. A escolha da API Gateway para funcionalidades de Gerenciamento de Tráfego, Segurança, Monitoramento e Logging, Conversão de Protocolos, Cache, Escalabilidade e Alta Disponibilidade, Extensibilidade são cruciais para o sucesso do projeto.
 
 ### Decisão
-Decidimos utilizar o Nginx como ferramenta para servir de proxy-reverso e LoadBalancer.
+Decidimos utilizar o Kong como nossa API Gateway devido às suas capacidades avançadas em:
+  - Gerenciamento de Tráfego: Balanceamento de carga e roteamento inteligente.
+  - Segurança: Autenticação e autorização robustas, criptografia TLS.
+  - Monitoramento e Logging: Integração com ferramentas como Prometheus e Grafana.
+  - Conversão de Protocolos: Suporte a múltiplos protocolos.
+  - Cache: Caching eficiente de respostas.
+  - Escalabilidade e Alta Disponibilidade: Suporte a escalabilidade horizontal e configurações de alta disponibilidade.
+  - Extensibilidade: Arquitetura de plugins flexível para personalização de funcionalidades.
 
 ### Justificativa
 - **Opções Consideradas**:
@@ -186,6 +193,7 @@ Decidimos utilizar o Redis como ferramenta para servir memória cache.
 
 - **Prós de Redis**:
   - Amplamente adotado e bem suportado pela comunidade.
+  - Flexibilidade de Dados com suporte a diversas estruturas de dados (strings, hashes, listas, sets), permitindo o cache eficiente de diferentes tipos de informações.
   - Funcionalidades robustas para alto gerenciamento de dados.
 
 Após avaliação das opções, decidimos pelo Redis devido à sua robustez, suporte pela comunidade e funcionalidades avançadas que atendem às nossas necessidades.
