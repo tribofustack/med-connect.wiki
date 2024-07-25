@@ -1,5 +1,8 @@
 ## Architecture
 
+### Legend
+![image](https://github.com/user-attachments/assets/bccf1209-144d-4bdf-8d35-d34ba1114ae9)
+
 ![image](https://github.com/user-attachments/assets/4b46b216-b59f-43c5-9157-1c35adbad2ee)
 
 ## Cloud GKE
