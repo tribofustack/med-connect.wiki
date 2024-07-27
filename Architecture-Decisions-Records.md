@@ -234,3 +234,40 @@ Após avaliação das opções, decidimos pelo GCP como provedor de cloud devido
 ### Consequências
 - A implementação do GCP deve facilitar o gerenciamento de serviços em nuvem.
 - Potenciais impactos incluem a necessidade de treinamento da equipe.
+
+<hr>
+
+## Uso do Anchore como segurança de CI/CD
+
+<div align="center">
+<img height="100" src="https://anchore.com/wp-content/uploads/2021/12/Anchore_Logo_Blue-500.png" />
+</div>
+
+### Contexto
+Estamos desenvolvendo um sistema com múltiplos microserviços que precisam estar disponíveis e seguros. A escolha de uma plataforma que reforçe a segurança das imagens em ambientes Docker e Kubernetes é crucial para o sucesso do projeto.
+
+### Decisão
+Decidimos utilizar o Anchore como ferramenta para prover segurança das imagens utilizadas, através dos pipelines.
+
+### Justificativa
+- **Opções Consideradas**:
+  - Anchore 
+  - Falco
+  - Orca Security
+  - Clair  
+
+- **Prós do Anchore**:
+  - Open Source.
+  - Detecção de Vulnerabilidades.
+  - Visibilidade e Controle.
+  - Monitoramento Contínuo + Resposta a Incidentes.
+  - Integração avançada com Docker.
+  - Compliance.
+  - Automação de Segurança.
+
+Após avaliação das opções, decidimos pelo Anchore como ferramenta de análise e compliance de contêineres, para escanear imagens de contêineres e detectar vulnerabilidades, garantir conformidade com políticas de segurança e fornecer relatórios detalhados sobre o estado de segurança das imagens.
+
+### Consequências
+- Potenciais impactos incluem a necessidade de treinamento da equipe.
+
+<br>
