@@ -10,7 +10,7 @@
 
 ## CI/CD
 
-![image](https://github.com/user-attachments/assets/0f29722f-eb8f-41e6-9e5d-005822a67378)
+![image](https://github.com/user-attachments/assets/97a1b8a4-aee3-4a85-84f8-283ac7559a36)
 
 ### subtitle
 ![image](https://github.com/user-attachments/assets/bccf1209-144d-4bdf-8d35-d34ba1114ae9)
